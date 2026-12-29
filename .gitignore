@@ -1,0 +1,30 @@
+# Python
+.venv/
+__pycache__/
+
+# Downloaded model
+models/
+
+# Never commit face photos, videos or face data
+*.jpg
+*.jpeg
+*.png
+*.heic
+*.bmp
+*.webp
+*.mp4
+*.mov
+*.avi
+*.npy
+*.npz
+*.pkl
+*.db
+*.sqlite*
+data/
+faces/
+
+# Passwords and secrets
+.env
+.env.*
+
+.DS_Store
